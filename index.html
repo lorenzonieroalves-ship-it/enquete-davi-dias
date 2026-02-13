@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quantos Davi dias existem?</title>
+</head>
+<body>
+
+<h1>Quantos Davi dias existem?</h1>
+<p>Vote em um número de 1 a 100 👇</p>
+
+<select id="voto">
+  <script>
+    for (let i = 1; i <= 100; i++) {
+      document.write(`<option value="${i}">${i}</option>`);
+    }
+  </script>
+</select>
+
+<br><br>
+<button onclick="votar()">Votar</button>
+
+<p id="resultado"></p>
+
+<script>
+  function votar() {
+    const valor = document.getElementById("voto").value;
+    document.getElementById("resultado").innerText =
+      "Você votou em: " + valor;
+  }
+</script>
+
+</body>
+</html>
